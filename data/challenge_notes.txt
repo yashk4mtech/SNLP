@@ -1,0 +1,107 @@
+[Mrs Kapoor|PERSON|P] visited the clinic for [recurring migraine|PROBLEM|A] .
+[She|PRONOUN|P] takes [sumatriptan|TREATMENT|B] at night .
+[The migraine|PROBLEM|A] has become less frequent .
+[Her|PRONOUN|P] [mother|PERSON|F1] suffered from [epilepsy|PROBLEM|F2] .
+
+[Mr Fernandes|PERSON|P] complains of [knee swelling|PROBLEM|A] .
+[It|PRONOUN|A] started three weeks ago .
+[He|PRONOUN|P] underwent [an ultrasound|TEST|B] yesterday .
+[The ultrasound|TEST|B] confirmed fluid build up .
+
+[Ms Roy|PERSON|P] was diagnosed with [anemia|PROBLEM|A] in June .
+[Iron tablets|TREATMENT|B] were prescribed to [her|PRONOUN|P] .
+[She|PRONOUN|P] says [the tablets|TREATMENT|B] cause nausea .
+
+[Mr Verma|PERSON|P] has [a chronic cough|PROBLEM|A] .
+[His|PRONOUN|P] [brother|PERSON|F1] has [tuberculosis|PROBLEM|F2] .
+[He|PRONOUN|F1] is currently on treatment in Pune .
+
+[Mrs Bose|PERSON|P] developed [an itchy rash|PROBLEM|A] on both arms .
+[Cetirizine|TREATMENT|B] was given for five days .
+[The rash|PROBLEM|A] cleared completely .
+[She|PRONOUN|P] stopped [the medicine|TREATMENT|B] after that .
+
+[Mr Kulkarni|PERSON|P] reported [dizziness|PROBLEM|A] on standing .
+[A blood test|TEST|B] was requested for [him|PRONOUN|P] .
+[The test|TEST|B] showed low sodium .
+
+[Ms Pillai|PERSON|P] has [asthma|PROBLEM|A] since childhood .
+[She|PRONOUN|P] uses [an inhaler|TREATMENT|B] twice daily .
+[Her|PRONOUN|P] [sister|PERSON|F1] has [eczema|PROBLEM|F2] .
+[She|PRONOUN|F1] lives abroad .
+
+[Mr Singh|PERSON|P] was brought in with [chest tightness|PROBLEM|A] .
+[An ECG|TEST|B] was performed immediately .
+[The ECG|TEST|B] was unremarkable .
+[He|PRONOUN|P] was discharged on [atorvastatin|TREATMENT|C] .
+
+[Mrs Thomas|PERSON|P] noticed [a neck lump|PROBLEM|A] last month .
+[It|PRONOUN|A] is painless .
+[She|PRONOUN|P] has been referred for [a biopsy|TEST|B] .
+
+[Mr Ali|PERSON|P] suffers from [acid reflux|PROBLEM|A] .
+[Pantoprazole|TREATMENT|B] has helped [him|PRONOUN|P] considerably .
+[He|PRONOUN|P] wants to continue [the drug|TREATMENT|B] for another month .
+
+[Ms Banerjee|PERSON|P] presented with [joint stiffness|PROBLEM|A] .
+[Her|PRONOUN|P] [father|PERSON|F1] had [gout|PROBLEM|F2] .
+[He|PRONOUN|F1] passed away in 2019 .
+[She|PRONOUN|P] was started on [naproxen|TREATMENT|B] .
+
+[Mr Dsouza|PERSON|P] experienced [blurred vision|PROBLEM|A] during work .
+[An eye examination|TEST|B] was carried out .
+[The examination|TEST|B] suggested early cataract .
+
+[Mrs Reddy|PERSON|P] has [insomnia|PROBLEM|A] .
+[Melatonin|TREATMENT|B] was tried first .
+[It|PRONOUN|B] did not help [her|PRONOUN|P] .
+
+[Mr Chawla|PERSON|P] came with [a swollen ankle|PROBLEM|A] after a fall .
+[An X-ray|TEST|B] was taken .
+[The X-ray|TEST|B] ruled out fracture .
+[He|PRONOUN|P] was advised [ice packs|TREATMENT|C] .
+
+[Ms George|PERSON|P] reports [fatigue|PROBLEM|A] for two months .
+[Her|PRONOUN|P] [mother|PERSON|F1] has [thyroid disease|PROBLEM|F2] .
+[A thyroid panel|TEST|B] was therefore ordered for [her|PRONOUN|P] .
+
+[Mr Menon|PERSON|P] has [lower back pain|PROBLEM|A] when sitting .
+[The pain|PROBLEM|A] radiates to the left leg .
+[Diclofenac|TREATMENT|B] gives [him|PRONOUN|P] partial relief .
+
+[Mrs Agarwal|PERSON|P] developed [a urinary infection|PROBLEM|A] .
+[Nitrofurantoin|TREATMENT|B] was prescribed .
+[She|PRONOUN|P] completed [the course|TREATMENT|B] .
+[The infection|PROBLEM|A] resolved .
+
+[Mr Bhatt|PERSON|P] was seen for [tremors|PROBLEM|A] in both hands .
+[His|PRONOUN|P] [father|PERSON|F1] was diagnosed with [Parkinson disease|PROBLEM|F2] .
+[An MRI|TEST|B] has been scheduled .
+
+[Ms Chopra|PERSON|P] complains of [ear pain|PROBLEM|A] .
+[It|PRONOUN|A] worsens while chewing .
+[She|PRONOUN|P] was given [antibiotic drops|TREATMENT|B] .
+[The drops|TREATMENT|B] are to be used for a week .
+
+[Mr Naik|PERSON|P] has [psoriasis|PROBLEM|A] on the scalp .
+[He|PRONOUN|P] applies [a steroid cream|TREATMENT|B] daily .
+[The cream|TREATMENT|B] has reduced scaling .
+
+[Mrs Saxena|PERSON|P] fainted at home and reported [palpitations|PROBLEM|A] .
+[A Holter study|TEST|B] was arranged .
+[The study|TEST|B] captured two episodes .
+[Her|PRONOUN|P] [brother|PERSON|F1] has [an arrhythmia|PROBLEM|F2] .
+
+[Mr Gill|PERSON|P] suffers from [seasonal allergies|PROBLEM|A] .
+[Loratadine|TREATMENT|B] works well for [him|PRONOUN|P] .
+[He|PRONOUN|P] takes [the tablet|TREATMENT|B] every morning .
+
+[Ms Dutta|PERSON|P] was admitted with [vomiting|PROBLEM|A] .
+[IV fluids|TREATMENT|B] were started .
+[The vomiting|PROBLEM|A] settled by evening .
+[She|PRONOUN|P] no longer needs [the fluids|TREATMENT|B] .
+
+[Mr Jain|PERSON|P] describes [burning feet|PROBLEM|A] at night .
+[A nerve conduction study|TEST|B] was done .
+[His|PRONOUN|P] [sister|PERSON|F1] has [neuropathy|PROBLEM|F2] .
+[She|PRONOUN|F1] takes pregabalin .

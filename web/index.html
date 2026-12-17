@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Coreference Resolver</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Clinical Coreference Resolver</h1>
+      <p>Statistical NLP micro-project &middot; Yash Manish Kantharia &middot; Research prototype, not for clinical use</p>
+    </div>
+    <nav>
+      <button data-tab="analyze" class="active">Coreference</button>
+      <button data-tab="lm">Language model</button>
+      <button data-tab="results">Experiments</button>
+    </nav>
+  </header>
+
+  <section id="analyze" class="tab grid">
+    <div>
+      <div class="card">
+        <h2>Clinical note</h2>
+        <textarea id="input" spellcheck="false" aria-label="Clinical note"></textarea>
+        <div class="row">
+          <button class="primary" id="run">Analyze</button>
+          <span id="samples" class="row inline"></span>
+        </div>
+        <label class="slider">
+          <span>Abstention threshold (&tau;)</span>
+          <input type="range" id="tau" min="0" max="0.99" step="0.01" value="0.15">
+          <b id="tauv">0.15</b>
+        </label>
+        <div class="hint">Higher = the model must be more confident before it links. Uncertain mentions go to human review.</div>
+      </div>
+      <div class="card">
+        <h2>Resolved references</h2>
+        <div id="note"></div>
+        <div class="hint">Same color and number = same entity. Dashed = needs review. Click a mention to see why.</div>
+      </div>
+      <div class="card">
+        <h2>Why this link?</h2>
+        <div id="why" class="empty">Click any highlighted mention.</div>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Structured patient information</h2>
+        <div id="out"></div>
+        <div class="row"><button id="json">Download JSON</button></div>
+      </div>
+      <div class="card">
+        <h2>Pipeline</h2>
+        <ol class="steps">
+          <li><b>Preprocessing</b>: normalize, split, tokenize</li>
+          <li><b>CRF</b>: detect mentions with BIO tags</li>
+          <li><b>Logistic regression</b>: patient or family</li>
+          <li><b>BiLSTM</b>: encode the note</li>
+          <li><b>Type constraints</b>: remove impossible antecedents</li>
+          <li><b>Gated scorer</b>: rank the remaining candidates</li>
+          <li><b>Abstention</b>: flag if the top two are closer than &tau;</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="lm" class="tab narrow" hidden>
+    <div class="card">
+      <h2>Trigram language model</h2>
+      <p>How familiar is a note to the model? Low perplexity means the wording resembles the training data. High perplexity is a warning that the other predictions may be unreliable.</p>
+      <textarea id="lm-input" spellcheck="false" aria-label="Text to score"></textarea>
+      <div class="row">
+        <button class="primary" id="lm-run">Compute perplexity</button>
+        <button data-lm="He was started on aspirin. The pain subsided after two days.">Seen wording</button>
+        <button data-lm="Loratadine works well for him. He takes the tablet every morning.">Unseen wording</button>
+      </div>
+    </div>
+    <div class="card" id="lm-out" hidden>
+      <div class="stats">
+        <div><b id="ppl"></b><span>perplexity</span></div>
+        <div><b id="oov"></b><span>out-of-vocabulary words</span></div>
+      </div>
+      <h2>Word by word</h2>
+      <div id="lm-words"></div>
+      <div class="hint">Darker blue = more probable given the two previous words. Red = never seen in training. Hover for the probability.</div>
+    </div>
+  </section>
+
+  <section id="results" class="tab narrow" hidden>
+    <div id="results-body" class="card empty">Loading...</div>
+  </section>
+</body>
+</html>
